@@ -1,0 +1,24 @@
+---
+/**
+ * Polar graticule behind the hero, the same frame the shorts open on:
+ * rings, meridians and a brass location pin. Turns slowly; still under
+ * prefers-reduced-motion.
+ */
+import '../styles/channel.css';
+const rings = [70, 140, 210, 280, 350, 420];
+const spokes = Array.from({ length: 24 }, (_, i) => (i * 15 * Math.PI) / 180);
+---
+<div class="backdrop" aria-hidden="true">
+  <svg class="globe" viewBox="-440 -440 880 880">
+    <g class="spin">
+      {rings.map((r) => <circle r={r} />)}
+      {spokes.map((a) => <line x1="0" y1="0" x2={(Math.cos(a) * 420).toFixed(1)} y2={(Math.sin(a) * 420).toFixed(1)} />)}
+    </g>
+    <circle class="rim" r="420" />
+    <circle class="hub" r="3" />
+    <g class="pin" transform="translate(-96 118)">
+      <circle class="ping" r="9" />
+      <circle class="dot" r="9" />
+    </g>
+  </svg>
+</div>

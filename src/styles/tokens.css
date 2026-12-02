@@ -1,0 +1,27 @@
+/* Footnote Globe (@footnoteglobe). Generated from tokens.json by brand/tools/build_tokens.py. */
+:root {
+  --bg: #10202b;
+  --bg-2: #172c3a;
+  --ink: #f4ead5;
+  --dim: #8fa3b0;
+  --accent: #e0a43a;
+  --accent-2: #c8553d;
+  --rule: #2a4152;
+  --c-sea: #1b3546;
+  --c-land: #d9c9a3;
+  --c-border: #b39c6b;
+  --c-graticule: rgba(244, 234, 213, 0.16);
+  --c-paper: #efe4cc;
+  --c-paper-ink: #22313b;
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Source Serif 4', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;
+  --type-title-weight: 650;
+  --type-title-tracking: -0.01em;
+  --type-caption-weight: 700;
+  --type-caption-tracking: 0;
+  --type-label-weight: 500;
+  --type-label-tracking: 0.12em;
+  --type-body-weight: 400;
+  --type-body-tracking: 0;
+}

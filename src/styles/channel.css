@@ -1,0 +1,15 @@
+/* Footnote Globe: navy sea, parchment ink, brass pin. */
+body { background: radial-gradient(ellipse at 70% 45%, var(--c-sea, #1b3546) 0%, var(--bg) 62%); }
+.globe { position: absolute; width: min(1100px, 150vw); aspect-ratio: 1; right: -22%; top: 50%; transform: translateY(-50%); }
+@media (max-width: 720px) { .globe { right: -60%; top: 30%; opacity: .7; } }
+.globe circle, .globe line { fill: none; stroke: var(--c-graticule, rgba(244,234,213,.16)); stroke-width: 1.2; }
+.globe .rim { stroke: color-mix(in srgb, var(--ink) 35%, transparent); stroke-width: 1.6; }
+.globe .hub { fill: var(--dim); stroke: none; }
+.spin { animation: spin 240s linear infinite; transform-origin: 0 0; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.pin .dot { fill: var(--accent); stroke: none; }
+.pin .ping { fill: none; stroke: var(--accent); stroke-width: 2; animation: ping 3s ease-out infinite; transform-origin: 0 0; }
+@keyframes ping { from { transform: scale(1); opacity: .9; } to { transform: scale(4); opacity: 0; } }
+.title { font-variation-settings: "opsz" 144; }
+.title::after { content: "\00B9"; color: var(--accent); font-size: .45em; vertical-align: super; margin-left: .05em; }
+.tagline { font-style: italic; font-weight: 400; }
