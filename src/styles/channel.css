@@ -11,5 +11,5 @@ body { background: radial-gradient(ellipse at 70% 45%, var(--c-sea, #1b3546) 0%,
 .pin .ping { fill: none; stroke: var(--accent); stroke-width: 2; animation: ping 3s ease-out infinite; transform-origin: 0 0; }
 @keyframes ping { from { transform: scale(1); opacity: .9; } to { transform: scale(4); opacity: 0; } }
 .title { font-variation-settings: "opsz" 144; }
-.title::after { content: "\00B9"; color: var(--accent); font-size: .45em; vertical-align: super; margin-left: .05em; }
+.title::after { content: "*"; color: var(--accent); font-size: .45em; vertical-align: super; margin-left: .05em; }
 .tagline { font-style: italic; font-weight: 400; }
